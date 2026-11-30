@@ -234,6 +234,7 @@ _金融メトリクスのライブラリ。_
 | [tf-quant-finance](https://github.com/google/tf-quant-finance) | Googleによる量子金融向け高性能TensorFlowライブラリ。                                                                       | ![GitHub stars](https://badgen.net/github/stars/google/tf-quant-finance) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [FinancePy](https://github.com/domokane/FinancePy)             | 固定収益・株式・FX・クレジットデリバティブを含む金融デリバティブのプライシングとリスク管理に特化したPython金融ライブラリ。 | ![GitHub stars](https://badgen.net/github/stars/domokane/FinancePy)      | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [PyQL](https://github.com/enthought/pyql)                      | 著名なプライシングライブラリQuantLibのPythonラッパー。                                                                     | ![GitHub stars](https://badgen.net/github/stars/enthought/pyql)          | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [asc350-ias36-goodwill-impairment-cli](https://github.com/hanzili/asc350-ias36-goodwill-impairment-cli) | FASB ASC 350 / IFRS IAS 36 のれん減損 DCF 評価、CAPM WACC、ゴードン成長終価、IAS 36.55 税前割引率反復計算に対応したゼロ依存 MIT Node.js ライブラリ・CLI。 | ![GitHub stars](https://badgen.net/github/stars/hanzili/asc350-ias36-goodwill-impairment-cli) | ![made-with-javascript](https://img.shields.io/badge/Made%20with-Javascript-1f425f.svg) |
 
 ### リスク
 
