@@ -658,6 +658,7 @@ A comprehensive list of **55 books** for quantitative traders.
 | [Blackarbs blog](http://www.blackarbs.com/blog/)                   |
 | [Hardikp, Hardik Patel blog](https://www.hardikp.com/)             |
 | [Hudson River Trading - HRTBeat Engineering](https://www.hudsonrivertrading.com/hrtbeat/category/engineering/) |
+| [Huginai, crypto paper desk research log](https://huginai.com/blog/) |
 | [Jane Street Tech Blog](https://blog.janestreet.com/) |
 | [Man Group Tech Articles](https://www.man.com/tech-articles-all) |
 | [Max Dama on Automated Trading](https://bit.ly/3wVZbh9)            |
