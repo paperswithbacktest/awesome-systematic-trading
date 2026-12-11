@@ -46,6 +46,8 @@ or Cursor over MCP.
 
 </details>
 
+For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithbacktest/quant-skills) provides Apache-2.0 instructions for financial research, leakage-aware validation, strategy replication and backtest auditing, with optional PWB MCP discovery. Start with `afml-research-workflow` or use the individual methods as needed.
+
 <!-- omit in toc -->
 ### What will you find here?
 
