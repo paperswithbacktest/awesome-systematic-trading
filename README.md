@@ -239,6 +239,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 |------------|-------------|-------|-----------|
 | [quantstats](https://github.com/ranaroussi/quantstats) | Portfolio analytics for quants, written in Python | ![GitHub stars](https://badgen.net/github/stars/ranaroussi/quantstats) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [ffn](https://github.com/pmorissette/ffn) | A financial function library for Python | ![GitHub stars](https://badgen.net/github/stars/pmorissette/ffn) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [luckcheck](https://github.com/sarthakk-1126/luckcheck) | Checks whether a backtest beat random portfolios from the same universe (same holdings count and rebalance dates), with an adjustment for how many strategy variants were tried | ![GitHub stars](https://badgen.net/github/stars/sarthakk-1126/luckcheck) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 ### Optimization
 
