@@ -259,6 +259,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [tf-quant-finance](https://github.com/google/tf-quant-finance) | High-performance TensorFlow library for quantitative finance from Google | ![GitHub stars](https://badgen.net/github/stars/google/tf-quant-finance) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [FinancePy](https://github.com/domokane/FinancePy) | A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives | ![GitHub stars](https://badgen.net/github/stars/domokane/FinancePy) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [PyQL](https://github.com/enthought/pyql) | Python wrapper of the famous pricing library QuantLib | ![GitHub stars](https://badgen.net/github/stars/enthought/pyql) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [asc350-ias36-goodwill-impairment-cli](https://github.com/hanzili/asc350-ias36-goodwill-impairment-cli) | Zero-dependency MIT Node.js library & CLI for FASB ASC 350 / IFRS IAS 36 DCF valuation, CAPM WACC, Gordon Growth terminal value, and IAS 36.55 iterative pre-tax discount-rate solving | ![GitHub stars](https://badgen.net/github/stars/hanzili/asc350-ias36-goodwill-impairment-cli) | ![made-with-javascript](https://img.shields.io/badge/Made%20with-Javascript-1f425f.svg) |
 
 ### Risk
 
