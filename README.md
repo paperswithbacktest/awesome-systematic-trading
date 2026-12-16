@@ -265,6 +265,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | Repository | Description | Stars | Made with |
 |------------|-------------|-------|-----------|
 | [pyfolio](https://github.com/quantopian/pyfolio) `dormant since 2023-12` | Portfolio and risk analytics in Python | ![GitHub stars](https://badgen.net/github/stars/quantopian/pyfolio) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [FillProof](https://github.com/withinwork/fillproof) | Forensic backtest & execution-physics auditor (MIT): black-box prefix-mutation look-ahead detector, OHLC same-bar SL/TP ambiguity bounds, partial-fill shortfall & perp wick liquidation stress tests, DP omniscient return ceiling, capacity wall, OHLCV sanity guard, DSR/PBO, and local MCP server | ![GitHub stars](https://badgen.net/github/stars/withinwork/fillproof) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 
 
