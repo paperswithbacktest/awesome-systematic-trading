@@ -310,6 +310,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [Gekko-Datasets](https://github.com/xFFFFF/Gekko-Datasets) `dormant since 2018-05` | Gekko trading bot dataset dumps. Download and use history files in SQLite format. | ![GitHub stars](https://badgen.net/github/stars/xFFFFF/Gekko-Datasets) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [CryptoInscriber](https://github.com/Optixal/CryptoInscriber) `dormant since 2018-03` | A live crypto currency historical trade data blotter. Download live historical trade data from any crypto exchange. | ![GitHub stars](https://badgen.net/github/stars/Optixal/CryptoInscriber) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [Crypto Lake](https://github.com/crypto-lake/lake-api) | High frequency order book & trade data for crypto | ![GitHub stars](https://badgen.net/github/stars/crypto-lake/lake-api) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [Memecoin API](https://github.com/blixtrade/memecoin-api-python) | Read-only REST, WebSocket, and MCP market data API for Solana (pump.fun, Meteora, Raydium), Base, BNB Chain, and 75+ chains: OHLCV candles, launches, bonding curves, holders, and wallet PnL ([memecoinapi.com](https://memecoinapi.com)) | ![GitHub stars](https://badgen.net/github/stars/blixtrade/memecoin-api-python) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 
 ## Data Science
