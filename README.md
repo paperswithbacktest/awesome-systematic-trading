@@ -375,6 +375,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [statsmodels](https://github.com/statsmodels/statsmodels) | Python module that allows users to explore data, estimate statistical models, and perform statistical tests. | ![GitHub stars](https://badgen.net/github/stars/statsmodels/statsmodels) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [tsfresh](https://github.com/blue-yonder/tsfresh) | Automatic extraction of relevant features from time series. | ![GitHub stars](https://badgen.net/github/stars/blue-yonder/tsfresh) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [pmdarima](https://github.com/alkaline-ml/pmdarima) | A statistical library designed to fill the void in Python's time series analysis capabilities, including the equivalent of R's auto.arima function. | ![GitHub stars](https://badgen.net/github/stars/alkaline-ml/pmdarima) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [GigaBTC](https://github.com/gigabtc-research/gigabtc-model) | Open-source (MIT) walk-forward structural and non-parametric quantile model for long-horizon Bitcoin price forecasting, with out-of-sample benchmarks and release-synced indicators for TradingView (Pine Script v6), GoCharting (Lipi v2), MetaTrader 5 (MQL5) and QuantConnect. | ![GitHub stars](https://badgen.net/github/stars/gigabtc-research/gigabtc-model) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 
 ## Visualization
