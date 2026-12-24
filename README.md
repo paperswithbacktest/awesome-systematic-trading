@@ -661,6 +661,7 @@ A comprehensive list of **55 books** for quantitative traders.
 | [Hardikp, Hardik Patel blog](https://www.hardikp.com/)             |
 | [Hudson River Trading - HRTBeat Engineering](https://www.hudsonrivertrading.com/hrtbeat/category/engineering/) |
 | [Jane Street Tech Blog](https://blog.janestreet.com/) |
+| [Lynx Tech Blog — Quant Trading](https://blog.lynxflow.co/en/categories/quant-trading/) |
 | [Man Group Tech Articles](https://www.man.com/tech-articles-all) |
 | [Max Dama on Automated Trading](https://bit.ly/3wVZbh9)            |
 | [Medallion.Club on Systematic Trading (FR)](https://medallion.club/trading-algorithmique-quantitatif-systematique/)            |
