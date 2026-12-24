@@ -51,7 +51,7 @@ For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithback
 <!-- omit in toc -->
 ### What will you find here?
 
-- [136 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
+- [137 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
 - [Strategies](#strategies) from published papers, each with its trading rules and runnable Python
 - [55 books](#books) for beginners and professionals
 - [22 videos](#videos) and interviews
@@ -146,6 +146,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [vnpy](https://github.com/vnpy/vnpy) | Python-based open source quantitative trading system development framework, officially released in January 2015, has grown step by step into a full-featured quantitative trading platform | ![GitHub stars](https://badgen.net/github/stars/vnpy/vnpy) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [zipline](https://github.com/quantopian/zipline) `dormant since 2024-02` | Zipline is a Pythonic algorithmic trading library. It is an event-driven system for backtesting. | ![GitHub stars](https://badgen.net/github/stars/quantopian/zipline) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [backtrader](https://github.com/mementum/backtrader) `dormant since 2024-08` | Event driven Python Backtesting library for trading strategies | ![GitHub stars](https://badgen.net/github/stars/mementum/backtrader) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [Tradewind](https://github.com/paperswithbacktest/tradewind) | Event-driven backtesting engine compatible with the backtrader API, under the Apache 2.0 licence, with numpy and pandas as its only required dependencies. Maintained by Papers With Backtest. | ![GitHub stars](https://badgen.net/github/stars/paperswithbacktest/tradewind) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [QUANTAXIS](https://github.com/QUANTAXIS/QUANTAXIS) | QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权/港股/虚拟货币 数据/回测/模拟/交易/可视化/多账户 纯本地量化解决方案 | ![GitHub stars](https://badgen.net/github/stars/QUANTAXIS/QUANTAXIS) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [QuantConnect](https://github.com/QuantConnect/Lean) | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) | ![GitHub stars](https://badgen.net/github/stars/QuantConnect/Lean) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [Rqalpha](https://github.com/ricequant/rqalpha) | A extendable, replaceable Python algorithmic backtest && trading framework supporting multiple securities | ![GitHub stars](https://badgen.net/github/stars/ricequant/rqalpha) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
@@ -623,6 +624,8 @@ A comprehensive list of **55 books** for quantitative traders.
 
 
 # Videos
+
+For a longer list, see [Quant Trading Videos](https://paperswithbacktest.com/videos): 400+ lectures, talks and interviews, free and without an account, ranked by how many people recommended them on Hacker News, r/quant, r/algotrading and Quant Stack Exchange.
 
 | Title                                                              | Likes |
 |--------------------------------------------------------------------|-------|
