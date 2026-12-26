@@ -51,7 +51,7 @@ For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithback
 <!-- omit in toc -->
 ### What will you find here?
 
-- [137 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
+- [138 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
 - [Strategies](#strategies) from published papers, each with its trading rules and runnable Python
 - [55 books](#books) for beginners and professionals
 - [22 videos](#videos) and interviews
@@ -133,7 +133,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 
 # Libraries and packages
 
-*List of **136 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
+*List of **138 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
 
 
 ## Backtesting and Live Trading
@@ -365,6 +365,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [MlFinLab (Hudson & Thames)](https://github.com/hudson-and-thames/mlfinlab) `dormant since 2023-10` | MlFinLab helps portfolio managers and traders who want to leverage the power of machine learning by providing reproducible, interpretable, and easy to use tools. | ![GitHub stars](https://badgen.net/github/stars/hudson-and-thames/mlfinlab) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [TradingGym](https://github.com/Yvictor/TradingGym) `dormant since 2024-02` | Trading and Backtesting environment for training reinforcement learning agent or simple rule base algo. | ![GitHub stars](https://badgen.net/github/stars/Yvictor/TradingGym) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [AlphaGen](https://github.com/ICT-FinD-Lab/alphagen) | Generating sets of formulaic alpha factors with reinforcement learning | ![GitHub stars](https://badgen.net/github/stars/ICT-FinD-Lab/alphagen) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) | Multi-agent LLM system (MIT) for automated alpha factor mining. An adversarial reviewer reruns each candidate evaluation and can veto it. | ![GitHub stars](https://badgen.net/github/stars/AutoResearch-Factory/AgonAlpha) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [Stock Trading Bot using Deep Q-Learning](https://github.com/pskrunner14/trading-bot) `dormant since 2023-12` | Stock Trading Bot using Deep Q-Learning | ![GitHub stars](https://badgen.net/github/stars/pskrunner14/trading-bot) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 
