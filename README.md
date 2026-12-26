@@ -51,7 +51,7 @@ For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithback
 <!-- omit in toc -->
 ### What will you find here?
 
-- [137 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
+- [138 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
 - [Strategies](#strategies) from published papers, each with its trading rules and runnable Python
 - [55 books](#books) for beginners and professionals
 - [22 videos](#videos) and interviews
@@ -133,7 +133,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 
 # Libraries and packages
 
-*List of **136 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
+*List of **138 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
 
 
 ## Backtesting and Live Trading
@@ -240,6 +240,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 |------------|-------------|-------|-----------|
 | [quantstats](https://github.com/ranaroussi/quantstats) | Portfolio analytics for quants, written in Python | ![GitHub stars](https://badgen.net/github/stars/ranaroussi/quantstats) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [ffn](https://github.com/pmorissette/ffn) | A financial function library for Python | ![GitHub stars](https://badgen.net/github/stars/pmorissette/ffn) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [polyedge-audit](https://github.com/tibo-official/polyedge-audit) | Zero-dependency Python CLI for auditing prediction market (Polymarket) wallet cash-flow conservation, SPLIT/MERGE/CONVERSION inventory churn, live CLOB VWAP slippage, and dynamic taker fee drag | ![GitHub stars](https://badgen.net/github/stars/tibo-official/polyedge-audit) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 ### Optimization
 
