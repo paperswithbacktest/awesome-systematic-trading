@@ -238,6 +238,7 @@
 | [tf-quant-finance](https://github.com/google/tf-quant-finance) | 谷歌为量化金融提供的高性能TensorFlow库 | ![GitHub stars](https://badgen.net/github/stars/google/tf-quant-finance) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [FinancePy](https://github.com/domokane/FinancePy) | 一个Python金融库，专注于金融衍生品的定价和风险管理，包括固定收益、股票、外汇和信用衍生品。 | ![GitHub stars](https://badgen.net/github/stars/domokane/FinancePy) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [PyQL](https://github.com/enthought/pyql) | 著名定价库QuantLib的Python封装器 | ![GitHub stars](https://badgen.net/github/stars/enthought/pyql) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [asc350-ias36-goodwill-impairment-cli](https://github.com/hanzili/asc350-ias36-goodwill-impairment-cli) | 零依赖 MIT 开源 Node.js 库与命令行工具，支持 FASB ASC 350 / IFRS IAS 36 商誉减值 DCF 估值、CAPM WACC、戈登永续增长终值及 IAS 36.55 税前折现率迭代求解 | ![GitHub stars](https://badgen.net/github/stars/hanzili/asc350-ias36-goodwill-impairment-cli) | ![made-with-javascript](https://img.shields.io/badge/Made%20with-Javascript-1f425f.svg) |
 
 ### 风险
 
