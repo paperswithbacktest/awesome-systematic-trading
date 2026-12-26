@@ -231,6 +231,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [ta-rust](https://github.com/greyblake/ta-rs) `dormant since 2024-07` | Technical analysis library for Rust language | ![GitHub stars](https://badgen.net/github/stars/greyblake/ta-rs) | ![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg) |
 | [kand](https://github.com/kand-ta/kand) | Technical analysis library written in Rust with Python and WASM bindings, exposing both batch and incremental streaming updates | ![GitHub stars](https://badgen.net/github/stars/kand-ta/kand) | ![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg) |
 | [wickra](https://github.com/wickra-lib/wickra) | Streaming-first technical-analysis library with a Rust core and native Python/Node/WASM bindings plus a C ABI (C, C++, C#/.NET, Go, Java, R); 514 O(1)-per-tick indicators across 24 families, bit-exact batch and streaming | ![GitHub stars](https://badgen.net/github/stars/wickra-lib/wickra) | ![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg) |
+| [us-stock-rs-vcp-radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) | Free MIT Python screener for Minervini Trend Template, VCP, Relative Strength ranking, and QQQ/SPY 200-SMA regime filter | ![GitHub stars](https://badgen.net/github/stars/farapril/-us-stock-rs-vcp-radar-) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 ### Metrics computation
 
