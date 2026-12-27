@@ -51,7 +51,7 @@ For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithback
 <!-- omit in toc -->
 ### What will you find here?
 
-- [137 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
+- [143 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
 - [Strategies](#strategies) from published papers, each with its trading rules and runnable Python
 - [55 books](#books) for beginners and professionals
 - [22 videos](#videos) and interviews
@@ -133,7 +133,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 
 # Libraries and packages
 
-*List of **136 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
+*List of **143 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
 
 
 ## Backtesting and Live Trading
@@ -171,6 +171,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [gobacktest](https://github.com/gobacktest/gobacktest) `archived` | A Go implementation of event-driven backtesting framework | ![GitHub stars](https://badgen.net/github/stars/gobacktest/gobacktest) | ![made-with-go](https://img.shields.io/badge/Made%20with-Go-1f425f.svg) |
 | [PineForge](https://github.com/pineforge-4pass/pineforge-engine) | Transpiles PineScript v6 strategies to C++ and runs deterministic offline backtests on user-provided OHLCV data. | ![GitHub stars](https://badgen.net/github/stars/pineforge-4pass/pineforge-engine) | ![made-with-c++](https://img.shields.io/badge/Made%20with-c++-1f425f.svg) |
 | [FlashFunk](https://github.com/HFQR/FlashFunk) | High Performance Runtime in Rust | ![GitHub stars](https://badgen.net/github/stars/HFQR/FlashFunk) | ![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg) |
+| [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | Self-hosted platform for AI-assisted Python strategy development, backtesting, paper trading, and live execution across crypto exchanges and traditional brokers | ![GitHub stars](https://badgen.net/github/stars/OpenByteInc/QuantDinger) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 
 ### General - Vector Based Frameworks
@@ -215,6 +216,8 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [PyTrendFollow](https://github.com/chrism2671/PyTrendFollow) `dormant since 2018-04` | PyTrendFollow - systematic futures trading using trend following | ![GitHub stars](https://badgen.net/github/stars/chrism2671/PyTrendFollow) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [TradeSight](https://github.com/rmbell09-lang/tradesight) | AI-powered algorithmic trading platform with RSI/MACD signals, overnight strategy tournaments, paper trading via Alpaca, multi-stock scanning, and web dashboard | ![GitHub stars](https://badgen.net/github/stars/rmbell09-lang/tradesight) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [PRISM-INSIGHT](https://github.com/dragon1086/prism-insight) | AI-powered stock analysis with 13 specialized agents, automated trading via KIS API (Korean & US markets) | ![GitHub stars](https://badgen.net/github/stars/dragon1086/prism-insight) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [oracle3](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) | Prediction-market trading engine for Kalshi, Polymarket and Solana: fee-aware no-arbitrage checks across related event contracts, statistical arbitrage, live or paper execution, and an MCP server for AI agents | ![GitHub stars](https://badgen.net/github/stars/YichengYang-Ethan/oracle3-prediction-market-agent) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [Blave Agent](https://github.com/Blave-TW/blave-agent) | macOS desktop workspace where your own Claude Code or Codex writes the strategy, backtests it (Monte Carlo permutation test, parameter scan, walk-forward) and runs it live on Binance, OKX, BingX, Gate.io, Bybit or paper trading | ![GitHub stars](https://badgen.net/github/stars/Blave-TW/blave-agent) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 
 ## Analytics
 
@@ -224,7 +227,8 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 
 | Repository | Description | Stars | Made with |
 |------------|-------------|-------|-----------|
-| [ta-lib](https://github.com/mrjbq7/ta-lib) | Perform technical analysis of financial market data | ![GitHub stars](https://badgen.net/github/stars/mrjbq7/ta-lib) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [TA-Lib](https://github.com/TA-Lib/ta-lib) | Technical analysis library with 200+ functions, including candlestick patterns, implemented natively in C/C++, Rust, Java and C#, with batch and streaming APIs | ![GitHub stars](https://badgen.net/github/stars/TA-Lib/ta-lib) | ![made-with-c](https://img.shields.io/badge/Made%20with-C-1f425f.svg) |
+| [ta-lib-python](https://github.com/TA-Lib/ta-lib-python) | Python wrapper for TA-Lib | ![GitHub stars](https://badgen.net/github/stars/TA-Lib/ta-lib-python) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [go-tart](https://github.com/iamjinlei/go-tart) `dormant since 2021-06` | A Go implementation of the [ta-lib]((https://github.com/mrjbq7/ta-lib) with streaming update support | ![GitHub stars](https://badgen.net/github/stars/iamjinlei/go-tart) | ![made-with-go](https://img.shields.io/badge/Made%20with-go-1f425f.svg) |
 | [pandas-ta](https://github.com/twopirllc/pandas-ta) `no longer available` | Pandas Technical Analysis (Pandas TA) is an easy to use library that leverages the Pandas package with more than 130 Indicators and Utility functions and more than 60 TA Lib Candlestick Patterns | ![GitHub stars](https://badgen.net/github/stars/twopirllc/pandas-ta) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [finta](https://github.com/peerchemist/finta) `archived` | Common financial technical indicators implemented in Pandas | ![GitHub stars](https://badgen.net/github/stars/peerchemist/finta) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
@@ -301,6 +305,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [Fundamental Analysis Data](https://github.com/JerBouma/FundamentalAnalysis) | Fully-fledged Fundamental Analysis package capable of collecting 20 years of Company Profiles, Financial Statements, Ratios and Stock Data of 20.000+ companies. | ![GitHub stars](https://badgen.net/github/stars/JerBouma/FundamentalAnalysis) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [Wallstreet](https://github.com/mcdallas/wallstreet) `dormant since 2024-07` | Wallstreet: Real time Stock and Option tools | ![GitHub stars](https://badgen.net/github/stars/mcdallas/wallstreet) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [pwb-toolbox](https://github.com/paperswithbacktest/pwb-toolbox) | Loader for the 32 Papers With Backtest datasets on Hugging Face: daily prices back to 1962 for stocks, ETFs, indices, currencies and commodities, sovereign yield curves, quarterly fundamentals, FRED-MD macro series, and 5.7 billion rows of 1-minute US equity bars. Cards and schemas are open to read, downloads are gated. | ![GitHub stars](https://badgen.net/github/stars/paperswithbacktest/pwb-toolbox) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | MCP server for Indian equities: quotes, quarterly financials, shareholding, a 326-ratio screener, FII/DII flows, option chains and company filings for about 8,200 NSE and BSE stocks, queryable from Claude, ChatGPT, Cursor or any MCP client. Free plan included. | ![GitHub stars](https://badgen.net/github/stars/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | ![made-with-typescript](https://img.shields.io/badge/Made%20with-TypeScript-1f425f.svg) |
 
 
 ### Cryptocurrencies
@@ -386,6 +391,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [D-Tale (Man Group)](https://github.com/man-group/dtale) | D-Tale is the combination of a Flask back-end and a React front-end to bring you an easy way to view & analyze Pandas data structures. | ![GitHub stars](https://badgen.net/github/stars/man-group/dtale) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [mplfinance](https://github.com/matplotlib/mplfinance) `dormant since 2024-08` | Financial Markets Data Visualization using Matplotlib | ![GitHub stars](https://badgen.net/github/stars/matplotlib/mplfinance) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [btplotting](https://github.com/happydasch/btplotting) | btplotting provides plotting for backtests, optimization results and live data from backtrader. | ![GitHub stars](https://badgen.net/github/stars/happydasch/btplotting) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [TradeCanvas](https://github.com/bonguynvan/tradecanvas) | Trading charts for the web with indicators, drawing tools, replay and orders on the chart, drawn with Canvas 2D or WebGL | ![GitHub stars](https://badgen.net/github/stars/bonguynvan/tradecanvas) | ![made-with-typescript](https://img.shields.io/badge/Made%20with-TypeScript-1f425f.svg) |
 
 
 # Strategies
