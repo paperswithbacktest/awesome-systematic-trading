@@ -51,7 +51,7 @@ For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithback
 <!-- omit in toc -->
 ### What will you find here?
 
-- [144 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
+- [143 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
 - [Strategies](#strategies) from published papers, each with its trading rules and runnable Python
 - [55 books](#books) for beginners and professionals
 - [22 videos](#videos) and interviews
@@ -133,7 +133,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 
 # Libraries and packages
 
-*List of **144 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
+*List of **143 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
 
 
 ## Backtesting and Live Trading
@@ -164,7 +164,6 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [qf-lib](https://github.com/quarkfin/qf-lib) | Modular event driven backtester with data vendor and broker integrations, portfolio construction tools and automated PDF reporting | ![GitHub stars](https://badgen.net/github/stars/quarkfin/qf-lib) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [trade-frame](https://github.com/rburkholder/trade-frame) | C++17 library and sample applications for automated trading of equities, futures, currencies, ETFs and options on IQFeed and Interactive Brokers data | ![GitHub stars](https://badgen.net/github/stars/rburkholder/trade-frame) | ![made-with-c++](https://img.shields.io/badge/Made%20with-c++-1f425f.svg) |
 | [QuantFabric](https://github.com/QuantFabric/QuantFabric) | Linux/C++ mid and high frequency trading system for the Chinese futures, stock and bond exchanges | ![GitHub stars](https://badgen.net/github/stars/QuantFabric/QuantFabric) | ![made-with-c++](https://img.shields.io/badge/Made%20with-c++-1f425f.svg) |
-| [aat](https://github.com/AsyncAlgoTrading/aat) | An asynchronous, event-driven framework for writing algorithmic trading strategies in python with optional acceleration in C++. It is designed to be modular and extensible, with support for a wide variety of instruments and strategies, live trading across (and between) multiple exchanges. | ![GitHub stars](https://badgen.net/github/stars/AsyncAlgoTrading/aat) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [sdoosa-algo-trade-python](https://github.com/sreenivasdoosa/sdoosa-algo-trade-python) `dormant since 2023-09` | This project is mainly for newbies into algo trading who are interested in learning to code their own trading algo using python interpreter. | ![GitHub stars](https://badgen.net/github/stars/sreenivasdoosa/sdoosa-algo-trade-python) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [lumibot](https://github.com/Lumiwealth/lumibot) | A very simple yet useful backtesting and sample based live trading framework (a bit slow to run...) | ![GitHub stars](https://badgen.net/github/stars/Lumiwealth/lumibot) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [quanttrader](https://github.com/letianzj/quanttrader) `dormant since 2024-06` | Backtest and live trading in Python. Event based. Similar to backtesting.py. | ![GitHub stars](https://badgen.net/github/stars/letianzj/quanttrader) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |

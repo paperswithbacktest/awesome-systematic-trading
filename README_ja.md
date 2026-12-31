@@ -49,7 +49,7 @@ MCP 経由で戦略カタログにアクセスする権限が含まれます。
 
 ### ここで見つかるもの
 
-- リサーチとライブトレーディング向けの [106のライブラリ・パッケージ](#ライブラリとパッケージ)。停止済み・休止中のプロジェクトには印を付けています
+- リサーチとライブトレーディング向けの [105のライブラリ・パッケージ](#ライブラリとパッケージ)。停止済み・休止中のプロジェクトには印を付けています
 - 公開論文からの [戦略](#戦略)。それぞれの売買ルールと実行可能な Python 付き
 - 初心者からプロ向けの [55冊の書籍](#書籍)
 - [22本の動画](#動画) とインタビュー
@@ -130,7 +130,7 @@ MCP 経由で戦略カタログにアクセスする権限が含まれます。
 
 # ライブラリとパッケージ
 
-_トレーディングボット、バックテスター、インジケーター、プライサーなどを実装した **106のライブラリ・パッケージ** のリストです。各ライブラリはプログラミング言語ごとに分類され、人気順（スター数の降順）に並んでいます。_
+_トレーディングボット、バックテスター、インジケーター、プライサーなどを実装した **105のライブラリ・パッケージ** のリストです。各ライブラリはプログラミング言語ごとに分類され、人気順（スター数の降順）に並んでいます。_
 
 ## バックテストとライブトレーディング
 
@@ -151,7 +151,6 @@ _トレーディングボット、バックテスター、インジケーター�
 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader)                   | 高性能アルゴリズムトレーディングプラットフォームとイベント駆動型バックテスター。                                                                                                                | ![GitHub stars](https://badgen.net/github/stars/nautechsystems/nautilus_trader)          | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [PandoraTrader](https://github.com/pegasusTrader/PandoraTrader)                        | C++で開発された高頻度量子取引プラットフォーム。複数の取引APIとクロスプラットフォームに対応。                                                                                                    | ![GitHub stars](https://badgen.net/github/stars/pegasusTrader/PandoraTrader)             | ![made-with-c++](https://img.shields.io/badge/Made%20with-c++-1f425f.svg)       |
 | [HFTBacktest](https://github.com/nkaz001/hftbacktest)                                  | Python+NumbaでHFTデータの高精度バックテスト。                                                                                                                                                   | ![GitHub stars](https://badgen.net/github/stars/nkaz001/hftbacktest)                     | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
-| [aat](https://github.com/AsyncAlgoTrading/aat)                                         | Pythonでアルゴリズムトレーディング戦略を記述するための非同期イベント駆動フレームワーク。C++による任意加速に対応。モジュール型・拡張可能で多様な銘柄・戦略・複数取引所のライブ取引をサポート。   | ![GitHub stars](https://badgen.net/github/stars/AsyncAlgoTrading/aat)                    | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [sdoosa-algo-trade-python](https://github.com/sreenivasdoosa/sdoosa-algo-trade-python) | Pythonインタープリターで自作トレーディングアルゴの開発に興味があるアルゴ取引初心者向けのプロジェクト。                                                                                          | ![GitHub stars](https://badgen.net/github/stars/sreenivasdoosa/sdoosa-algo-trade-python) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [lumibot](https://github.com/Lumiwealth/lumibot)                                       | シンプルながら実用的なバックテスト・サンプルベースのライブトレーディングフレームワーク（実行はやや遅め）。                                                                                      | ![GitHub stars](https://badgen.net/github/stars/Lumiwealth/lumibot)                      | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [quanttrader](https://github.com/letianzj/quanttrader)                                 | Pythonでのバックテストとライブトレーディング。イベントベースでbacktesting.pyに類似。                                                                                                            | ![GitHub stars](https://badgen.net/github/stars/letianzj/quanttrader)                    | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
