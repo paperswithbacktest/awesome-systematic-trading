@@ -51,7 +51,7 @@ For coding-agent workflows, [PWB Quant Skills](https://github.com/paperswithback
 <!-- omit in toc -->
 ### What will you find here?
 
-- [142 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
+- [143 libraries and packages](#libraries-and-packages) for research and live trading, with dead and dormant projects flagged
 - [Strategies](#strategies) from published papers, each with its trading rules and runnable Python
 - [55 books](#books) for beginners and professionals
 - [22 videos](#videos) and interviews
@@ -133,7 +133,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 
 # Libraries and packages
 
-*List of **142 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
+*List of **143 libraries and packages** implementing trading bots, backtesters, indicators, pricers, etc. Each library is categorized by its programming language and ordered by descending populatrity (number of stars).*
 
 
 ## Backtesting and Live Trading
@@ -298,6 +298,7 @@ Method and caveats are written up on [the wiki](https://paperswithbacktest.com/w
 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 200+ financial metrics, ratios, technical indicators and risk measures computed from Financial Modeling Prep and Yahoo Finance data | ![GitHub stars](https://badgen.net/github/stars/JerBouma/FinanceToolkit) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Up to date remote data access for pandas, works for multiple versions of pandas. | ![GitHub stars](https://badgen.net/github/stars/pydata/pandas-datareader) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [edgartools](https://github.com/dgunning/edgartools) | SEC EDGAR filings in Python: XBRL fundamentals, 13F institutional holdings, insider transactions (Forms 3/4/5) and 8-K events | ![GitHub stars](https://badgen.net/github/stars/dgunning/edgartools) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [Gloom](https://github.com/gloom-sh/gloomberb) | Market research app for desktop, browser and command line: quotes, price history, financials, SEC filings, options chains and news, with JSON or CSV output for scripts and an MCP server | ![GitHub stars](https://badgen.net/github/stars/gloom-sh/gloomberb) | ![made-with-typescript](https://img.shields.io/badge/Made%20with-TypeScript-1f425f.svg) |
 | [Quandl](https://github.com/quandl/quandl-python) `archived` | Get millions of financial and economic dataset from hundreds of publishers via a single free API. | ![GitHub stars](https://badgen.net/github/stars/quandl/quandl-python) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [findatapy](https://github.com/cuemacro/findatapy) | findatapy creates an easy to use Python API to download market data from many sources including Quandl, Bloomberg, Yahoo, Google etc. using a unified high level interface. | ![GitHub stars](https://badgen.net/github/stars/cuemacro/findatapy) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [Investpy](https://github.com/alvarobartt/investpy) | Financial Data Extraction from Investing.com with Python | ![GitHub stars](https://badgen.net/github/stars/alvarobartt/investpy) | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |

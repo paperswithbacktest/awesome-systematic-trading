@@ -49,7 +49,7 @@ MCP 経由で戦略カタログにアクセスする権限が含まれます。
 
 ### ここで見つかるもの
 
-- リサーチとライブトレーディング向けの [104のライブラリ・パッケージ](#ライブラリとパッケージ)。停止済み・休止中のプロジェクトには印を付けています
+- リサーチとライブトレーディング向けの [105のライブラリ・パッケージ](#ライブラリとパッケージ)。停止済み・休止中のプロジェクトには印を付けています
 - 公開論文からの [戦略](#戦略)。それぞれの売買ルールと実行可能な Python 付き
 - 初心者からプロ向けの [55冊の書籍](#書籍)
 - [22本の動画](#動画) とインタビュー
@@ -130,7 +130,7 @@ MCP 経由で戦略カタログにアクセスする権限が含まれます。
 
 # ライブラリとパッケージ
 
-_トレーディングボット、バックテスター、インジケーター、プライサーなどを実装した **104のライブラリ・パッケージ** のリストです。各ライブラリはプログラミング言語ごとに分類され、人気順（スター数の降順）に並んでいます。_
+_トレーディングボット、バックテスター、インジケーター、プライサーなどを実装した **105のライブラリ・パッケージ** のリストです。各ライブラリはプログラミング言語ごとに分類され、人気順（スター数の降順）に並んでいます。_
 
 ## バックテストとライブトレーディング
 
@@ -261,6 +261,7 @@ _金融メトリクスのライブラリ。_
 | [yfinance](https://github.com/ranaroussi/yfinance)                           | Yahoo!ファイナンスから市場データをスレッド化されたPythonicな方法でダウンロード。                                               | ![GitHub stars](https://badgen.net/github/stars/ranaroussi/yfinance)           | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [AkShare](https://github.com/akfamily/akshare)                               | 人に優しいエレガントでシンプルなPython向け金融データインターフェースライブラリ。                                               | ![GitHub stars](https://badgen.net/github/stars/akfamily/akshare)              | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader)             | 複数バージョンのpandasに対応した最新のリモートデータアクセス。                                                                 | ![GitHub stars](https://badgen.net/github/stars/pydata/pandas-datareader)      | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
+| [Gloom](https://github.com/gloom-sh/gloomberb) | デスクトップ、ブラウザ、コマンドラインで使える市場調査アプリ。株価、過去の価格、財務データ、SEC 提出書類、オプションチェーン、ニュースに対応し、スクリプト向けの JSON・CSV 出力と MCP サーバーを備える | ![GitHub stars](https://badgen.net/github/stars/gloom-sh/gloomberb) | ![made-with-typescript](https://img.shields.io/badge/Made%20with-TypeScript-1f425f.svg) |
 | [Quandl](https://github.com/quandl/quandl-python)                            | 単一の無料APIで数百のプロバイダーから数百万の金融・経済データセットを取得。                                                    | ![GitHub stars](https://badgen.net/github/stars/quandl/quandl-python)          | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [findatapy](https://github.com/cuemacro/findatapy)                           | Quandl、Bloomberg、Yahoo、Googleなど多数のソースから統一した高レベルインターフェースで市場データをダウンロードするPython API。 | ![GitHub stars](https://badgen.net/github/stars/cuemacro/findatapy)            | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
 | [Investpy](https://github.com/alvarobartt/investpy)                          | PythonでInvesting.comから金融データを抽出。                                                                                    | ![GitHub stars](https://badgen.net/github/stars/alvarobartt/investpy)          | ![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg) |
